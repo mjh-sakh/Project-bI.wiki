@@ -8,3 +8,7 @@ Setting up coding environment.
 Running same "Hello world" code at all machines. 
 
 Creating and closing Project task. 
+
+## [[Stage 1. First road map]]?
+Splitting tasks between team members. 
+
