@@ -2,7 +2,7 @@
 Also know as 2D stage. 
 
 # [[Stage 2]]
-Also know as Unity stage.
+Also know as 3D or Unity stage.
 
 # [[Stage 3]]
 Also know as Hardware stage.
