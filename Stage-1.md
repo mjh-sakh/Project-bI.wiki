@@ -1,5 +1,13 @@
+# Goals
+## Product
 End goal of this stage is to have 2D array navigating system. 
 
+## Educational
+**Organization**: Git, Kanban
+
+**Programming**: Modules, ..
+
+# Process
 ## [[Basics]]
 Setting up Git and doing first commit and pull request, filing first issue.
 
