@@ -15,8 +15,10 @@ Setting up coding environment.
 
 Running same "Hello world" code at all machines. 
 
-Creating and closing Project task. 
+## [[Road map]]
+Creating and aligning on vision how to get to result, review steps of development of first stage, discuss interests etc. 
 
-## [[Road map]]?
-Splitting tasks between team members. 
+## [[Tasks in Project Board]]
+Creating and closing dummy Project task. 
 
+Generating tasks with responsible coders at Project Board. 
